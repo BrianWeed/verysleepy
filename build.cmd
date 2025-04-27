@@ -64,7 +64,7 @@ rem Note: MSBuild on AppVeyor has some strange problems when
 rem building against the v100 toolset:
 rem http://help.appveyor.com/discussions/problems/6000-link-fatal-error-lnk1158-cannot-run-cvtresexe
 
-if not defined TOOLSET set TOOLSET=v120_xp
+if not defined TOOLSET set TOOLSET=v143
 
 rem Build Very Sleepy
 
